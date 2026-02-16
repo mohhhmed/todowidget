@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TodoWidget</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            padding: 24px 48px;
+            border-bottom: 1px solid #1a1a1a;
+            background-color: #000000;
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            color: #ffffff;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 48px 24px;
+        }
+
+        .content {
+            max-width: 720px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 64px;
+            font-weight: 600;
+            letter-spacing: -2px;
+            margin-bottom: 24px;
+            line-height: 1.1;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: #999999;
+            margin-bottom: 64px;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+
+        .download-container {
+            background-color: #111111;
+            border: 1px solid #222222;
+            padding: 48px;
+            margin-bottom: 48px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background-color: #6b46c1;
+            color: #ffffff;
+            padding: 16px 48px;
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            background-color: #7c3aed;
+        }
+
+        .version-info {
+            margin-top: 24px;
+            color: #666666;
+            font-size: 13px;
+            letter-spacing: 0.5px;
+        }
+
+        .widget-preview {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 48px;
+        }
+
+        .specs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background-color: #1a1a1a;
+            border: 1px solid #1a1a1a;
+            margin-bottom: 48px;
+        }
+
+        .spec-item {
+            background-color: #0a0a0a;
+            padding: 32px 24px;
+            text-align: center;
+        }
+
+        .spec-label {
+            font-size: 12px;
+            color: #666666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .spec-value {
+            font-size: 16px;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        footer {
+            padding: 32px 48px;
+            border-top: 1px solid #1a1a1a;
+            background-color: #000000;
+            text-align: center;
+        }
+
+        .footer-text {
+            font-size: 13px;
+            color: #666666;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 40px;
+            }
+            
+            .specs {
+                grid-template-columns: 1fr;
+            }
+            
+            header, footer {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-text">TODOWIDGET</div>
+    </header>
+
+    <main>
+        <div class="content">
+            <h1>TODOWIDGET</h1>
+
+            <div class="download-container">
+                <a href="TodoWidget.exe" class="download-btn" download>DOWNLOAD TODOWIDGET.EXE</a>
+                <p class="version-info">VERSION 1.0 • WINDOWS 10/11 • 64-BIT</p>
+            </div>
+
+            <img src="todo.png" alt="TodoWidget Preview" class="widget-preview">
+        </div>
+    </main>
+
+    <footer>
+        <p class="footer-text">© 2026 TodoWidget. All rights reserved.</p>
+    </footer>
+</body>
+</html>
